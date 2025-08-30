@@ -1,0 +1,8 @@
+{
+  "type": "object",
+  "properties": {
+    "a": { "type": "integer", "description": "First number" },
+    "b": { "type": "integer", "description": "Second number" }
+  },
+  "required": ["a", "b"]
+}
